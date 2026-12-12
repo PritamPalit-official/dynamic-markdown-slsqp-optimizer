@@ -1,0 +1,231 @@
+{
+  "project": "Dynamic Markdown & Terminal-Inventory Price Optimization Engine",
+  "data_source": "synthetic_seed_42",
+  "panel_shape": {
+    "n_skus": 500,
+    "n_weeks": 12,
+    "n_panel_observations": 6000,
+    "cohorts": [
+      "Athletic_Footwear",
+      "Festive_Ethnic",
+      "Fresh_Bakery_Dry",
+      "Winter_Outerwear"
+    ],
+    "mean_salvage_pct_of_cost": 24.98
+  },
+  "elasticity_panel_regression": {
+    "pooled_beta_price": -1.7756,
+    "pooled_beta_price_se": 0.01,
+    "pooled_beta_week": -0.1202,
+    "pooled_beta_week_se": 0.0007,
+    "pooled_r2": 0.9497,
+    "pooled_adj_r2": 0.9451,
+    "cohort_params": {
+      "Athletic_Footwear": {
+        "beta_price": -1.5157,
+        "beta_price_se": 0.0091,
+        "beta_price_ci_low": -1.5334,
+        "beta_price_ci_high": -1.4979,
+        "beta_week": -0.0749,
+        "beta_week_se": 0.0006,
+        "beta_week_ci_low": -0.0761,
+        "beta_week_ci_high": -0.0738,
+        "r2": 0.9769,
+        "n_obs": 1500
+      },
+      "Festive_Ethnic": {
+        "beta_price": -1.8485,
+        "beta_price_se": 0.0092,
+        "beta_price_ci_low": -1.8665,
+        "beta_price_ci_high": -1.8304,
+        "beta_week": -0.1343,
+        "beta_week_se": 0.0006,
+        "beta_week_ci_low": -0.1354,
+        "beta_week_ci_high": -0.1331,
+        "r2": 0.9863,
+        "n_obs": 1500
+      },
+      "Fresh_Bakery_Dry": {
+        "beta_price": -2.1064,
+        "beta_price_se": 0.0096,
+        "beta_price_ci_low": -2.1251,
+        "beta_price_ci_high": -2.0877,
+        "beta_week": -0.1656,
+        "beta_week_se": 0.0006,
+        "beta_week_ci_low": -0.1668,
+        "beta_week_ci_high": -0.1645,
+        "r2": 0.9902,
+        "n_obs": 1500
+      },
+      "Winter_Outerwear": {
+        "beta_price": -1.6449,
+        "beta_price_se": 0.0091,
+        "beta_price_ci_low": -1.6626,
+        "beta_price_ci_high": -1.6271,
+        "beta_week": -0.1053,
+        "beta_week_se": 0.0005,
+        "beta_week_ci_low": -0.1064,
+        "beta_week_ci_high": -0.1043,
+        "r2": 0.9831,
+        "n_obs": 1500
+      }
+    }
+  },
+  "policy_benchmark": {
+    "n_skus": 500,
+    "total_i0_units": 171371.0,
+    "total_landed_cost_usd": 7457595.99,
+    "slsqp_convergence_rate_pct": 100.0,
+    "slsqp_continuous_gross_margin_usd": 6152973.23,
+    "slsqp_gross_margin_usd": 5924403.83,
+    "wait_gross_margin_usd": 5092269.0,
+    "margin_lift_usd": 832134.83,
+    "margin_lift_pct": 16.34,
+    "slsqp_revenue_usd": 13288894.67,
+    "wait_revenue_usd": 12269847.39,
+    "revenue_lift_usd": 1019047.27,
+    "revenue_lift_pct": 8.31,
+    "slsqp_sell_through_pct": 94.36,
+    "wait_sell_through_pct": 84.45,
+    "sell_through_lift_pp": 9.91,
+    "slsqp_salvage_units": 9666.5,
+    "wait_salvage_units": 26641.8,
+    "salvage_waste_reduction_units": 16975.3,
+    "salvage_waste_reduction_pct": 63.72,
+    "pct_skus_slsqp_beats_wait": 100.0,
+    "cohort_summary": {
+      "Athletic_Footwear": {
+        "n_skus": 125,
+        "total_i0": 48071.0,
+        "slsqp_gross_margin_usd": 1674055.51,
+        "wait_gross_margin_usd": 1511572.0,
+        "margin_lift_usd": 162483.51,
+        "margin_lift_pct": 10.75,
+        "slsqp_revenue_usd": 3995501.73,
+        "wait_revenue_usd": 3790206.73,
+        "revenue_lift_pct": 5.42,
+        "slsqp_sell_through_pct": 95.18,
+        "wait_sell_through_pct": 88.2,
+        "slsqp_salvage_units": 2315.4,
+        "wait_salvage_units": 5674.3,
+        "salvage_waste_reduction_pct": 59.19
+      },
+      "Festive_Ethnic": {
+        "n_skus": 125,
+        "total_i0": 35768.0,
+        "slsqp_gross_margin_usd": 1618158.11,
+        "wait_gross_margin_usd": 1357203.52,
+        "margin_lift_usd": 260954.59,
+        "margin_lift_pct": 19.23,
+        "slsqp_revenue_usd": 3385616.33,
+        "wait_revenue_usd": 3074359.81,
+        "revenue_lift_pct": 10.12,
+        "slsqp_sell_through_pct": 94.31,
+        "wait_sell_through_pct": 82.94,
+        "slsqp_salvage_units": 2036.6,
+        "wait_salvage_units": 6102.6,
+        "salvage_waste_reduction_pct": 66.63
+      },
+      "Fresh_Bakery_Dry": {
+        "n_skus": 125,
+        "total_i0": 51399.0,
+        "slsqp_gross_margin_usd": 688776.26,
+        "wait_gross_margin_usd": 545381.03,
+        "margin_lift_usd": 143395.23,
+        "margin_lift_pct": 26.29,
+        "slsqp_revenue_usd": 1487485.52,
+        "wait_revenue_usd": 1320739.76,
+        "revenue_lift_pct": 12.63,
+        "slsqp_sell_through_pct": 92.79,
+        "wait_sell_through_pct": 81.74,
+        "slsqp_salvage_units": 3703.8,
+        "wait_salvage_units": 9386.2,
+        "salvage_waste_reduction_pct": 60.54
+      },
+      "Winter_Outerwear": {
+        "n_skus": 125,
+        "total_i0": 36133.0,
+        "slsqp_gross_margin_usd": 1943413.94,
+        "wait_gross_margin_usd": 1678112.44,
+        "margin_lift_usd": 265301.5,
+        "margin_lift_pct": 15.81,
+        "slsqp_revenue_usd": 4420291.09,
+        "wait_revenue_usd": 4084541.09,
+        "revenue_lift_pct": 8.22,
+        "slsqp_sell_through_pct": 95.54,
+        "wait_sell_through_pct": 84.84,
+        "slsqp_salvage_units": 1610.7,
+        "wait_salvage_units": 5478.8,
+        "salvage_waste_reduction_pct": 70.6
+      }
+    }
+  },
+  "weekly_rung_counts": {
+    "1": {
+      "20% Off": 481,
+      "35% Off": 0,
+      "Full Price": 19
+    },
+    "2": {
+      "20% Off": 488,
+      "35% Off": 12,
+      "Full Price": 0
+    },
+    "3": {
+      "20% Off": 457,
+      "35% Off": 43,
+      "Full Price": 0
+    },
+    "4": {
+      "20% Off": 390,
+      "35% Off": 110,
+      "Full Price": 0
+    },
+    "5": {
+      "20% Off": 319,
+      "35% Off": 181,
+      "Full Price": 0
+    },
+    "6": {
+      "20% Off": 290,
+      "35% Off": 210,
+      "Full Price": 0
+    },
+    "7": {
+      "20% Off": 287,
+      "35% Off": 213,
+      "Full Price": 0
+    },
+    "8": {
+      "20% Off": 287,
+      "35% Off": 213,
+      "Full Price": 0
+    },
+    "9": {
+      "20% Off": 287,
+      "35% Off": 213,
+      "Full Price": 0
+    },
+    "10": {
+      "20% Off": 287,
+      "35% Off": 213,
+      "Full Price": 0
+    },
+    "11": {
+      "20% Off": 287,
+      "35% Off": 213,
+      "Full Price": 0
+    },
+    "12": {
+      "20% Off": 287,
+      "35% Off": 213,
+      "Full Price": 0
+    }
+  },
+  "charts": [
+    "images/elasticity_decay_diagnostics.png",
+    "images/markdown_ladder_trajectories.png",
+    "images/policy_margin_sellthrough_benchmark.png",
+    "images/inventory_clearance_heatmap.png"
+  ]
+}
