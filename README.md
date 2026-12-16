@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/PritamPalit-official/dynamic-markdown-slsqp-optimizer/actions/workflows/ci.yml/badge.svg)](https://github.com/PritamPalit-official/dynamic-markdown-slsqp-optimizer/actions/workflows/ci.yml)
 
+**Live Streamlit App:** [https://pritampalit-official-dynamic-markdown-slsqp-optimize-app-7j03fb.streamlit.app/](https://pritampalit-official-dynamic-markdown-slsqp-optimize-app-7j03fb.streamlit.app/)
+
 Constrained nonlinear markdown optimization engine for seasonal apparel and perishable retail inventory. Combines **time-decaying log-log panel elasticity estimation (`statsmodels`)** with **sequential least squares programming (`scipy.optimize.minimize`, `method='SLSQP'`)** and **4-rung business-rule ladder discretization** (`Full Price -> 20% Off -> 35% Off -> 50% Off`) with `.99` / `₹_99` psychological endings and terminal salvage floor constraints.
 
 ---
